@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualizações Olímpicas</title>
+  <script src="https://d3js.org/d3.v6.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Visualização 1: Total de Medalhas por País</h1>
+  <label for="sport-select">Selecione um Esporte:</label>
+  <select id="sport-select"></select>
+
+  <div id="visualization-container">
+    <div id="bar-chart-container"></div>
+    <div id="athlete-details-container">
+      <h3>Atletas e Medalhas</h3>
+      <ul id="athlete-details"></ul>
+    </div>
+  </div>
+
+  <h1>Visualização 2: Scatterplot de comparação</h1>
+  <div id="scatterplot-container">
+    <div id="scatterplot-controls">
+      <label for="year-select">Selecione o Ano:</label>
+      <select id="year-select"></select>
+    </div>
+    <div id="scatterplot-content">
+      <div id="scatterplot-chart"></div>
+      <div id="scatterplot-info">
+        <h4>Informações dos Esportes</h4>
+        <div id="sports-info"></div>
+      </div>
+    </div>
+  </div>
+
+  <h1>Visualização 3: Scatterplot Animado</h1>
+  <div id="scatterplot-animation-container"></div>
+  <div>
+    <button id="start-animation">Iniciar Animação</button>
+    <button id="stop-animation">Pausar Animação</button>
+    <button id="restart-animation">Reiniciar Animação</button>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>

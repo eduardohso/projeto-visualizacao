@@ -1,0 +1,172 @@
+/* Layout geral */
+body {
+  font-family: 'Roboto', sans-serif; /* Moderno e claro */
+  margin: 0;
+  padding: 0;
+  background-color: #121212; /* Fundo escuro */
+  color: #e0e0e0; /* Texto claro */
+}
+
+/* Títulos */
+h1, h3, h4 {
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Contêiner de visualizações */
+#visualization-container,
+#scatterplot-content {
+  display: flex;
+  margin-top: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Contêiner de gráficos */
+#bar-chart-container,
+#scatterplot-chart {
+  flex: 2;
+  background-color: #1e1e1e; /* Fundo escuro para gráficos */
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Contêiner lateral */
+#athlete-details-container,
+#scatterplot-info {
+  display: flex; /* Consistência visual */
+  flex-direction: column; /* Itens na vertical */
+  max-height: 500px; /* Limite de altura */
+  width: 650px;
+  overflow-y: auto !important; /* Rolagem automática */
+  overflow-x: hidden; /* Evita rolagem horizontal */
+  border: 1px solid #424242; /* Escuro para tema dark */
+  background: #1e1e1e; /* Fundo escuro */
+  color: #ffffff; /* Texto claro */
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Sombra moderna */
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  visibility: hidden;
+  background-color: rgba(0, 0, 0, 0.9);
+  color: #ffffff;
+  border: 1px solid #333;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Botões */
+button {
+  margin: 10px 5px;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #424242;
+  background-color: #2c2c2c;
+  color: #ffffff;
+  border-radius: 5px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #3d3d3d;
+  transform: translateY(-2px);
+}
+
+/* Estilo da lista de medalhistas */
+#athlete-details {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Medalhas de ouro */
+.medal-gold {
+  background-color: #ffd700; /* Dourado */
+  color: #121212;
+  font-weight: bold;
+  padding: 8px 10px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Medalhas de prata */
+.medal-silver {
+  background-color: #c0c0c0; /* Prateado */
+  color: #121212;
+  font-weight: bold;
+  padding: 8px 10px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Medalhas de bronze */
+.medal-bronze {
+  background-color: #cd7f32; /* Bronze */
+  color: #ffffff;
+  font-weight: bold;
+  padding: 8px 10px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Estilo adicional para medalhas */
+.medal {
+  font-weight: normal;
+  color: inherit;
+}
+
+/* Eixos do gráfico */
+.axis path,
+.axis line {
+  stroke: #424242;
+}
+
+.axis text {
+  fill: #e0e0e0;
+  font-size: 12px;
+}
+
+/* Barras do gráfico */
+.bar {
+  fill: #4caf50; /* Cor principal */
+  transition: fill 0.2s ease, transform 0.2s ease;
+}
+
+.bar:hover {
+  fill: #66bb6a;
+  /* transform: scale(1.02); */
+}
+
+/* Título do gráfico */
+.chart-title {
+  fill: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  text-anchor: middle;
+}
+
+/* Mensagem de erro (sem dados) */
+.no-data {
+  fill: #ff5252;
+  font-size: 16px;
+  text-anchor: middle;
+}
